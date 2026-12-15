@@ -4,7 +4,7 @@
 // everywhere (including on its own head), glancing sideways with the
 // unshakeable calm of a dog who has never seen that cushion in its life.
 // Node stdlib only. The PNG is encoded by hand (zlib + CRC32), the scene
-// is rasterised at 2x and box-downsampled for clean anti-aliased edges.
+// is rasterised at 2x and box-downsampled for clean anti-aliased edges. Guard: 1024x1024, ≤1MiB.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
